@@ -1,1 +1,39 @@
-IyBtZWRpY2FsLW1hbmFnZXItYnVpbGQKCmBtZWRpY2FsLW1hbmFnZXJgIOeahOeLrOeri+WFrOW8gOaehOW7uuaOp+WItuS7k+W6k+OAggoKIyMg5b2T5YmN54q25oCBCgotIOacrOS7k+W6k+W3suWIneWni+WMlu+8jOS7heWMheWQq+aOpeWFpeivtOaYjuOAggotIOWIneWni+WMluaXtu+8jEdpdEh1YiBBUEkg6L+U5Zue5rqQ5LuT5bqTIGBwZXJyeS05OTktbmljZS9tZWRpY2FsLW1hbmFnZXJgIOS4uuepuuOAggotIOWwmuacqumFjee9ruaehOW7uuW3peS9nOa1geOAgeiHquWKqOinpuWPkeaIluWujOaIkOS6keerr+aehOW7uumqjOaUtuOAggoKIyMg5L+d5a+G6L6555WMCgrlupTnlKjmupDnoIHnu6fnu63kv53nlZnlnKjljp/np4HmnInku5PlupPjgILmraTlhazlvIDku5PlupPlj6rnlKjkuo7nu4/ov4flrqHmn6XnmoTpgJrnlKjmnoTlu7rmjqfliLbmlofku7bvvIznpoHmraLmj5DkuqTlupTnlKjmupDnoIHjgIHmgqPogIXmiJbnl4XljobotYTmlpnjgIHmlbDmja7lupPjgIHnp4HkurrphY3nva7jgIHlh63mja7jgIHor4HkuabjgIHmj4/ov7Dmlofku7bjgIFJUEEg5oiW6Kej5a+G56eB6ZKl44CC5bey5pyJ6aG555uu57un57ut5Zyo5Y6f5L2N572u5byA5Y+R77yb5pys5qyh5Yid5aeL5YyW5LiN6L+e5o6l5oiW6L+Q6KGM6K+l6aG555uu44CCCgojIyDlkI7nu63mjqXlhaXopoHmsYIKCjEuIOa6kOmhueebruWHhuWkh+WlveWQju+8jOWFiOaguOWvueecn+WunueahOa1i+ivleWSjOaJk+WMheWRveS7pO+8jOWGjea3u+WKoOaJi+WKqOinpuWPkeeahOW3peS9nOa1geOAggoyLiDkvb/nlKjlj6/kv6HnmoTlrozmlbTmj5DkuqQgU0hBIOWbuuWumua6kOeggeeJiOacrO+8m+ivu+WPluWHreaNruS7hemAieaLqea6kOS7k+W6k++8jOW5tumZkOWItuS4uiBDb250ZW50cyDlj6ror7vlj4ogR2l0SHViIOW/hemcgOeahCBNZXRhZGF0YSDor7vlj5bmnYPpmZDjgILlh63mja7kv53lrZjliLAgQWN0aW9ucyBTZWNyZXRz77yM56aB5q2i5YaZ5YWl5Luj56CB5oiW5paH5qGj44CCCjMuIOmBv+WFjeWcqOWFrOW8gOaXpeW/l+S4rei+k+WHuua6kOeggeOAgeaCo+iAheS/oeaBr+aIluWHreaNru+8m+ivpue7huiviuaWreaXpeW/l+WSjOW/heimgeS6p+eJqeWKoOWvhuWQjuaJjeWPr+S4iuS8oO+8jOino+WvhuengemSpeS7heS/neeVmeWcqOacrOWcsOOAggo0LiDlhYjnlKjml6DmlY/mhJ/moLfkvovpqozor4HmiJDlip/jgIHlpLHotKXkuI7op6Plr4bmtYHnqIvvvIzlho3mjqXlhaXnnJ/lrp7mnoTlu7rjgIIKNS4gSVBBIOmAmui/h+WKoOWvhiBBcnRpZmFjdCDmiJblj6booYzlrqHmn6XnmoTnp4HmnInkuqTku5jmuKDpgZPkv53lrZjvvIzkuI3mj5DkuqTliLAgR2l077yb562+5ZCN5ZKM5Y+R5biD5Y+m6KGM5qC46aqM44CCCgrku6XkuIrkuLrmjqXlhaXopoHmsYLvvIzlsJrmnKrlrp7njrDmiJbpqozmlLbjgILliJvlu7rmnKzku5PlupPkuI3ku6PooajkupHnq6/mnoTlu7rlt7LmgaLlpI3jgII=
+# medical-manager-build
+
+`medical-manager` 的独立公开构建控制仓库。
+
+## 当前状态
+
+- 本仓库仅包含接入和维护说明，没有可执行的构建工作流。
+- 2026-12-07 再次核对时，GitHub API 仍返回源仓库 `perry-999-nice/medical-manager` 为空。
+- 尚未配置构建工作流、自动触发或完成云端构建验收。
+
+## 保密边界
+
+应用源码继续保留在原私有仓库。此公开仓库只用于经过审查的通用构建控制文件，禁止提交应用源码、患者或病历资料、数据库、私人配置、凭据、证书、描述文件、IPA 或解密私钥。已有项目继续在原位置开发；本次初始化不连接或运行该项目。
+
+## 后续接入要求
+
+1. 源项目准备好后，先核对真实的测试和打包命令，再添加手动触发的工作流。
+2. 使用可信的完整提交 SHA 固定源码版本；读取凭据仅选择源仓库，并限制为 Contents 只读及 GitHub 必需的 Metadata 读取权限。凭据保存到 Actions Secrets，禁止写入代码或文档。
+3. 避免在公开日志中输出源码、患者信息或凭据；详细诊断日志和必要产物加密后才可上传，解密私钥仅保留在本地。
+4. 先用无敏感样例验证成功、失败与解密流程，再接入真实构建。
+5. IPA 通过加密 Artifact 或另行审查的私有交付渠道保存，不提交到 Git；签名和发布另行核验。
+
+以上为接入要求，尚未实现或验收。创建本仓库不代表云端构建已恢复。
+
+## 与原项目隔离
+
+本仓库的设置和说明只作用于 `medical-manager-build`。维护本仓库不修改原项目工作区、源码分支、现有 CI、部署、数据库或发布流程；不为原仓库添加 Webhook，也不复用原项目的自托管运行器、凭据或数据。当前没有工作流，不会因本仓库提交或 PR 启动真实构建。
+
+源仓库为空时，不能推断应用的技术栈、编造测试命令、复制其他项目的打包脚本，或把空仓库检查作为真实构建成功。源项目就绪后，须先重新核对入口、依赖、平台及实际测试和打包命令。
+
+## 维护与权限规则
+
+- `main` 的修改通过功能分支和 PR 合并，管理员同样遵守；单人维护不要求另一人的批准。禁止强推和删除主分支，暂不要求尚不存在的状态检查或部署结果。
+- Actions 默认只读，禁止 Actions 创建或批准 PR；未来工作流仍须显式声明所需最小权限，不能依赖默认值约束另行提供的令牌。
+- 外部 Actions 依赖固定到经过核验的完整提交 SHA；所有外部贡献者的 fork PR 工作流须先获得维护者批准。
+- 接入真实构建前，先使用完全合成的无敏感数据验证成功、失败、加密、解密和公开日志边界；样例不得读取原项目凭据或真实医疗数据。
+- 真实构建采用手动触发并固定可信的完整源码 SHA；详细日志和必要产物加密后才可上传，设置短期保留，不自动签名、发布或修改原项目。
+
+以上维护规则与后续接入要求不代表真实构建已经接通；真实构建和交付仍需单独验收。
